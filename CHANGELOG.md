@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [FILM2GETHER 2.3.0](https://github.com/nousername451445/film2gether/releases/tag/v2.3.0)
 
 * Start watching compatible H.264 movies while preparation continues. The room waits if preparation falls behind.
 * Enable **Allow jumps ahead** to prepare a later section on demand. Pause to cancel a pending jump.

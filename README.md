@@ -2,9 +2,9 @@
 
 Formerly **Cinelink**. [Upgrading from Cinelink](docs/SETUP.md#upgrading-from-cinelink)
 
-[![Download FILM2GETHER 2.2.0 for Windows x64](docs/download.svg)](https://github.com/nousername451445/film2gether/releases/download/v2.2.0/FILM2GETHER-Setup-2.2.0-x64.exe)
+[![Download FILM2GETHER 2.3.0 for Windows x64](docs/download.svg)](https://github.com/nousername451445/film2gether/releases/download/v2.3.0/FILM2GETHER-Setup-2.3.0-x64.exe)
 
-[Portable Windows x64](https://github.com/nousername451445/film2gether/releases/download/v2.2.0/FILM2GETHER-Portable-2.2.0-x64.zip) · [Windows ARM64, macOS, Linux and latest release](https://github.com/nousername451445/film2gether/releases/latest) · [SHA-256 checksums](https://github.com/nousername451445/film2gether/releases/download/v2.2.0/FILM2GETHER-2.2.0-SHA256.txt)
+[Portable Windows x64](https://github.com/nousername451445/film2gether/releases/download/v2.3.0/FILM2GETHER-Portable-2.3.0-x64.zip) · [Windows ARM64, macOS, Linux and latest release](https://github.com/nousername451445/film2gether/releases/latest) · [SHA-256 checksums](https://github.com/nousername451445/film2gether/releases/download/v2.3.0/FILM2GETHER-2.3.0-SHA256.txt)
 
 Only the host needs a download. Guests open an invite in their browser. Windows builds are unsigned and may trigger an unknown-publisher warning. [Check your download](docs/SETUP.md#verify-a-windows-download).
 
@@ -46,7 +46,7 @@ I defined the product requirements, directed development and tested the experien
 
 **The host** runs FILM2GETHER on a computer, chooses a movie and keeps the computer awake. By default, FILM2GETHER prepares a temporary copy locally before playback. Check the free space on your temporary drive. Preparation can require space for two copies plus overhead. A two-hour movie at 8 Mbps uses about 7.2 GB before extra soundtracks and overhead.
 
-**Coming in the next release** · If you build from source, you can [start watching during preparation, jump ahead and save a movie for later](docs/SETUP.md#playback-and-quality-options). The 2.2.0 downloads above use full preparation.
+**New in 2.3.0** · You can [start watching during preparation, jump ahead and save a movie for later](docs/SETUP.md#playback-and-quality-options). The new downloads include these options.
 
 | Host computer | Choose from the release assets |
 | --- | --- |

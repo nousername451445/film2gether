@@ -12,13 +12,13 @@ Nonempty FILM2GETHER_PASSPHRASE and FILM2GETHER_ICE_SERVERS take precedence over
 
 ## Verify a Windows download
 
-Download your installer or ZIP and the checksum file from the [same release](https://github.com/nousername451445/film2gether/releases/latest). For the 2.2.0 x64 installer, open PowerShell in your download folder and run the following. Substitute your filename for another package.
+Download your installer or ZIP and the checksum file from the [same release](https://github.com/nousername451445/film2gether/releases/latest). For the 2.3.0 x64 installer, open PowerShell in your download folder and run the following. Substitute your filename for another package.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\FILM2GETHER-Setup-2.2.0-x64.exe
+Get-FileHash -Algorithm SHA256 .\FILM2GETHER-Setup-2.3.0-x64.exe
 ```
 
-Compare all 64 characters with the entry for that filename, ignoring capitalization. If the values differ, stop and discard the download. The checksum detects a mismatch with the published file. It cannot establish publisher identity. The 2.2.0 Windows builds have no Authenticode signature.
+Compare all 64 characters with the entry for that filename, ignoring capitalization. If the values differ, stop and discard the download. The checksum detects a mismatch with the published file. It cannot establish publisher identity. The 2.3.0 Windows builds have no Authenticode signature.
 
 ## Windows
 
@@ -104,7 +104,7 @@ If the tunnel restarts, copy and resend the latest invite. Refreshing the browse
 
 ## Return to a movie
 
-These options and early playback are available in source builds after 2.2.0.
+These options and early playback are included in version 2.3.0 and later.
 
 Choose the movie from the host panel and enable **Keep or reuse a prepared copy** before starting. Select the same file and option again to validate and reuse it. The command-line auto-start and unchecked option use temporary storage. On a shared computer others using your OS account may see retained media. The host panel shows the per-user location and estimated space. The 20 GiB store removes older inactive entries first. Only one retained screening can use the store at once.
 
@@ -112,7 +112,7 @@ After validation use Resume or Start over. The room stays paused until the host 
 
 ## Playback and quality options
 
-In builds after 2.2.0, choose a movie in the host panel. Leave early playback off to prepare the full movie before watching. All preparation runs on the host.
+In version 2.3.0 and later, choose a movie in the host panel. Leave early playback off to prepare the full movie before watching. All preparation runs on the host.
 
 * **Start early** is an experimental choice for copy-compatible H.264 movies at least 30 seconds long. It checks after two minutes of movie content or half a short clip, whichever comes first. Slow preparation can require a longer wait. This is a content threshold, not an estimate of elapsed time. The lighter part of the timeline shows prepared media. By default you can seek inside that range. Native HLS viewers should join before preparation or after completion.
 * **Allow jumps ahead** appears after **Start early** for compatible movies at least 48 seconds long. Launch the app without a movie argument, choose the file in the host panel and select both options before preparing. Selecting a file from the command line starts full preparation automatically.
